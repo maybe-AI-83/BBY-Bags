@@ -2,7 +2,7 @@
 
 Handgenähte Jacquard-Handtaschen (Anklebags, Knotbags). Gebaut mit Jimdo als Online-Shop-Projekt in der Umschulung zum Kaufmann im E-Commerce.
 
-- Live-Version: https://peony-3.jimdosite.com/
+- Der Shop ist ein Schulprojekt und derzeit nicht online.
 - Screenshots (Shop, Kontakt, Galerie): [screenshots/](screenshots/)
 
 ## Seiten
