@@ -6,7 +6,7 @@ Handgenähte Jacquard-Handtaschen (Anklebags, Knotbags). Gebaut mit Jimdo als On
 - Screenshots (Shop, Kontakt, Galerie): [screenshots/](screenshots/)
 
 ## Seiten
-- **Home:** Hero "Jacquard Anklebag", Markengeschichte, Bildergalerie "Farbe, Stoff und Liebe", Kundenstimme, Kontaktformular, FAQ
+- **Home:** Hero "Jacquard Anklebag", Markengeschichte, Bildergalerie "Farbe, Stoff und Liebe", Taschen im Detail, Kontaktformular, FAQ
 - **Shop:** Produktseite BBY BAGS Jacquard Anklebag Gold|Koi (Preis, Lieferzeit, Produktbeschreibung)
 - **Über mich:** Die Geschichte hinter PEONY
 - **Kontakt:** Formular und Karte
